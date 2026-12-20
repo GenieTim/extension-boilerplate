@@ -25,9 +25,9 @@
   },
   "homepage": "https://www.emailthis.me/extension-boilerplate",
   "devDependencies": {
-    "@babel/core": "^8.1.7",
+    "@babel/core": "^8.1.9",
     "@babel/preset-env": "^8.1.5",
-    "@babel/register": "^8.1.5",
+    "@babel/register": "^8.1.8",
     "babelify": "^10.0.0",
     "browserify": "^17.0.1",
     "cross-env": "^10.1.0",
